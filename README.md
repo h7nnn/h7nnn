@@ -23,7 +23,7 @@ I care about software that opens immediately, runs offline, keeps zero secrets i
 
 | Project | Overview | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[CYPHR Graticule](https://github.com/h7nnn/cyphr-toolkit)** | Local-first W.D. Gann Research Atlas (Edition 2.0.1) with 53 executable instruments, as-of tape replay, an attributed Sourcebook, and a single-file offline HTML build. | `TypeScript` `Vite` `decimal.js` `Python` | [Live App](https://cyphrlabs.net) · [Release v2.0.1](https://github.com/h7nnn/cyphr-toolkit/releases/tag/v2.0.1) |
+| **[CYPHR Graticule](https://github.com/h7nnn/cyphr-toolkit)** | Local-first W.D. Gann Research Atlas (Edition 2.1.0) with live Kraken crypto & FX candles, confirmed swing anchors, Evidence & Intelligence workers, an attributed Sourcebook, and offline PWA support. | `TypeScript` `Vite` `decimal.js` `Python` | [Live App](https://cyphrlabs.net) · [Release v2.1.0](https://github.com/h7nnn/cyphr-toolkit/releases/tag/v2.1.0) |
 
 ### Engineering Principles
 
