@@ -1,22 +1,19 @@
-# Muhammad Hassan (`@h7nnn`)
-
-Quantitative finance researcher and software developer based in Lahore, building local-first market geometry tools and security-hardened web software.
+Hey, I'm Muhammad Hassan. I live in Lahore, study W.D. Gann market geometry, and build small, fast, local-first web tools that stay honest about their math.
 
 **Website:** [cyphrlabs.net](https://cyphrlabs.net) · **Contact:** `admin@cyphrlabs.net`
 
----
+### Featured Project: CYPHR Graticule
 
-### Flagship Project
+| Detail | Specification |
+| --- | --- |
+| **Project** | [CYPHR Graticule (`h7nnn/cyphr-toolkit`)](https://github.com/h7nnn/cyphr-toolkit) |
+| **Edition** | Edition 2.0.1 |
+| **Instruments** | 53 executable instruments (Square of Nine, angle fans, three-point reversal charts, old-extreme retests, seasonal-extremes registers, attributed historical Sourcebook) |
+| **Stack** | TypeScript, Vite, `decimal.js`, Python oracle (`test:oracle`) |
+| **Live** | [cyphrlabs.net](https://cyphrlabs.net) |
 
-**[CYPHR Graticule (`h7nnn/cyphr-toolkit`)](https://github.com/h7nnn/cyphr-toolkit)**
-Local-first W.D. Gann Research Atlas (Edition 2.0.1), built with TypeScript, Vite, and `decimal.js`.
+### Engineering Principles
 
-- **53 Executable Instruments:** Square of Nine, angle fans, three-point reversal charts, old-extreme retests, seasonal-extremes registers, and an attributed historical Sourcebook.
-- **Deterministic & Local-First:** Exact decimal arithmetic backed by a Python mathematical oracle (`test:oracle`), web worker tape replay, portable checksummed study JSON, and a single-file offline HTML build.
-- **Hardened Static Architecture:** Zero serverless handlers, strict CSP (`default-src 'none'; script-src 'self'`), HSTS, automated CodeQL SAST, Dependabot, and Playwright/axe-core browser verification.
-
-### Focus Areas
-
-- **Deterministic Financial Math:** Auditable price-time geometry and cycle analysis without floating-point drift or black-box claims.
-- **Static-First Security:** Minimal attack surface, strict HTTP security headers, input validation at every boundary, and zero client-side secrets.
-- **Core Stack:** TypeScript, Python, Vite, `decimal.js`, Playwright, and GitHub Actions.
+- **Exact numbers:** Exact decimal arithmetic via `decimal.js` backed by a Python mathematical oracle, avoiding floating-point drift or black-box claims.
+- **Static-first security:** Zero serverless handlers, strict CSP (`default-src 'none'; script-src 'self'`), HSTS, automated CodeQL SAST, Dependabot, and Playwright/axe-core browser verification.
+- **Offline longevity:** Local-first execution with web worker tape replay, portable checksummed study JSON, and a single-file offline HTML build.
