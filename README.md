@@ -1,19 +1,41 @@
-Hey, I'm Muhammad Hassan. I live in Lahore, study W.D. Gann market geometry, and build small, fast, local-first web tools that stay honest about their math.
+<div align="center">
+  <a href="https://cyphrlabs.net">
+    <img src="https://raw.githubusercontent.com/h7nnn/cyphr-toolkit/main/public/wireframe.webp" alt="CYPHR Wireframe Bat" width="180" />
+  </a>
 
-**Website:** [cyphrlabs.net](https://cyphrlabs.net) · **Contact:** `admin@cyphrlabs.net`
+  <h1>Muhammad Hassan <code>@h7nnn</code></h1>
+  <p>Building local-first market geometry tools, exact math, and static web apps from Lahore.</p>
 
-### Featured Project: CYPHR Graticule
+  <p>
+    <a href="https://cyphrlabs.net"><img src="https://img.shields.io/badge/LIVE_ATLAS-CYPHRLABS.NET-090B10?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="cyphrlabs.net" /></a>
+    <a href="https://github.com/h7nnn/cyphr-toolkit"><img src="https://img.shields.io/badge/FLAGSHIP-CYPHR_GRATICULE-111318?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="CYPHR Graticule" /></a>
+    <a href="mailto:admin@cyphrlabs.net"><img src="https://img.shields.io/badge/CONTACT-ADMIN%40CYPHRLABS.NET-181B22?style=for-the-badge" alt="Email" /></a>
+  </p>
+</div>
 
-| Detail | Specification |
-| --- | --- |
-| **Project** | [CYPHR Graticule (`h7nnn/cyphr-toolkit`)](https://github.com/h7nnn/cyphr-toolkit) |
-| **Edition** | Edition 2.0.1 |
-| **Instruments** | 53 executable instruments (Square of Nine, angle fans, three-point reversal charts, old-extreme retests, seasonal-extremes registers, attributed historical Sourcebook) |
-| **Stack** | TypeScript, Vite, `decimal.js`, Python oracle (`test:oracle`) |
-| **Live** | [cyphrlabs.net](https://cyphrlabs.net) |
+---
+
+Hey, I'm **Muhammad Hassan**. I live in Lahore, study W.D. Gann market geometry, and build small, fast, local-first web tools that stay honest about their math.
+
+I care about software that opens immediately, runs offline, keeps zero secrets in the browser, and lets you inspect every calculation instead of hiding behind a black box.
+
+### Flagship Project
+
+| Project | Overview | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[CYPHR Graticule](https://github.com/h7nnn/cyphr-toolkit)** | Local-first W.D. Gann Research Atlas (Edition 2.0.1) with 53 executable instruments, as-of tape replay, an attributed Sourcebook, and a single-file offline HTML build. | `TypeScript` `Vite` `decimal.js` `Python` | [Live App](https://cyphrlabs.net) · [Release v2.0.1](https://github.com/h7nnn/cyphr-toolkit/releases/tag/v2.0.1) |
 
 ### Engineering Principles
 
-- **Exact numbers:** Exact decimal arithmetic via `decimal.js` backed by a Python mathematical oracle, avoiding floating-point drift or black-box claims.
-- **Static-first security:** Zero serverless handlers, strict CSP (`default-src 'none'; script-src 'self'`), HSTS, automated CodeQL SAST, Dependabot, and Playwright/axe-core browser verification.
-- **Offline longevity:** Local-first execution with web worker tape replay, portable checksummed study JSON, and a single-file offline HTML build.
+- **Exact numbers:** Financial and geometric tools should use decimal arithmetic and verifiable oracles, not sloppy floats or hand-wavy charts.
+- **Static-first security:** Zero unnecessary backend proxies, strict CSP (`default-src 'none'; script-src 'self'`), automated CodeQL scans, and clean input validation.
+- **Offline longevity:** Software worth using should still open and work cleanly as a local file years from now.
+
+<div align="center">
+  <br />
+  <img src="https://img.shields.io/badge/TypeScript-090B10?style=flat-square&logo=typescript&logoColor=F8FAFC" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-090B10?style=flat-square&logo=python&logoColor=F8FAFC" alt="Python" />
+  <img src="https://img.shields.io/badge/Vite-090B10?style=flat-square&logo=vite&logoColor=F8FAFC" alt="Vite" />
+  <img src="https://img.shields.io/badge/Playwright-090B10?style=flat-square&logo=playwright&logoColor=F8FAFC" alt="Playwright" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-090B10?style=flat-square&logo=githubactions&logoColor=F8FAFC" alt="GitHub Actions" />
+</div>
