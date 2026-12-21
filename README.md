@@ -7,7 +7,7 @@
   <p>Building local-first market geometry tools, exact math, and static web apps from Lahore.</p>
 
   <p>
-    <a href="https://cyphrlabs.net"><img src="https://img.shields.io/badge/LIVE_ATLAS-CYPHRLABS.NET-090B10?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="cyphrlabs.net" /></a>
+    <a href="https://cyphrlabs.net"><img src="https://img.shields.io/badge/LIVE_TEMP_V18.2-CYPHRLABS.NET-090B10?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="cyphrlabs.net" /></a>
     <a href="https://github.com/h7nnn/cyphr-toolkit"><img src="https://img.shields.io/badge/FLAGSHIP-CYPHR_GRATICULE-111318?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="CYPHR Graticule" /></a>
     <a href="mailto:admin@cyphrlabs.net"><img src="https://img.shields.io/badge/CONTACT-ADMIN%40CYPHRLABS.NET-181B22?style=for-the-badge" alt="Email" /></a>
   </p>
@@ -23,7 +23,7 @@ I care about software that opens immediately, runs offline, keeps zero secrets i
 
 | Project | Overview | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[CYPHR Graticule](https://github.com/h7nnn/cyphr-toolkit)** | Local-first W.D. Gann Research Atlas (Edition 2.4.0) with public Deriv gold (`XAU/USD`) and Kraken crypto & FX feeds, confirmed closing-pivot swing anchors, a 53-method register, UTC replay, Evidence & Intelligence workers, an attributed Sourcebook, and offline PWA support. | `TypeScript` `Vite` `decimal.js` `Python` | [Live App](https://cyphrlabs.net) · [Release v2.4.0](https://github.com/h7nnn/cyphr-toolkit/releases/tag/v2.4.0) |
+| **[CYPHR Toolkit · Atelier v18.2](https://github.com/h7nnn/cyphr-toolkit)** | **Temporary stable production upgrade** while Meridian 4.0 undergoes software and backend uplift outside the frontend. Static local-first W.D. Gann analysis suite (Atelier and Noir themes, 35-module workspace, offline PWA, optional edge API routes). | `HTML` `JavaScript` `PWA` `Cloudflare Pages` | [Live App](https://cyphrlabs.net) · [Release v18.2-temp-stable](https://github.com/h7nnn/cyphr-toolkit/releases/tag/v18.2-temp-stable) |
 
 ### Engineering Principles
 
